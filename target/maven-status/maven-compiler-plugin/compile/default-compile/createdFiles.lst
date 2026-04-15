@@ -1,8 +1,9 @@
-com\dodo\Tarefa$Prioridade.class
-com\dodo\App$1.class
-com\dodo\App$3.class
-com\dodo\Tarefa$Status.class
-com\dodo\Tarefa.class
-com\dodo\App$4.class
-com\dodo\App$2.class
+com\dodo\model\Tarefa$Status.class
+com\dodo\service\DodoService$2.class
+com\dodo\service\DodoService$4.class
+com\dodo\service\DodoService$1.class
+com\dodo\model\Tarefa.class
 com\dodo\App.class
+com\dodo\model\Tarefa$Prioridade.class
+com\dodo\service\DodoService$3.class
+com\dodo\service\DodoService.class

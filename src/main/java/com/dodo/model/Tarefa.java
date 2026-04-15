@@ -1,4 +1,4 @@
-package com.dodo;
+package com.dodo.model;
 
 public class Tarefa {
 
